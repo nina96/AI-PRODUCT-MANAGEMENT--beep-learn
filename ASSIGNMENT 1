@@ -1,0 +1,163 @@
+# Assignment 1: AI and My Role as an Assistant Product Manager
+# Task 1 
+
+Pick one real job you know well: your own, a friend's, or a family business role such as a pharmacy assistant in Lucknow or a sales coordinator in Surat. List at least ten tasks that job does in a normal week.
+
+For each task, write one row with: the task, the zone (green: AI drafts and you skim; amber: AI assists and a person decides; red: keep it human), one sentence on why, and who owns the final result. Then run one green task through a free assistant (ChatGPT, Gemini, Claude or Copilot), using only invented or public facts, and paste the prompt and the output. Circle every factual claim in the output and note which ones you checked and against what.
+
+What good looks like: zones that follow two questions (how bad is a mistake, and does it need judgement, empathy or accountability), at least two red tasks, no personal data anywhere, and an honest note on any claim the AI invented.
+
+How it is judged: sensible zones with reasons (40%), a clear owner per task (20%), the worked green example with checked claims (30%), and privacy kept throughout (10%).
+
+
+## 1. Introduction
+
+I work as an Assistant Product Manager, where I support product development by understanding user problems, brainstorming feature ideas, writing user stories, defining requirements, and supporting feature planning.
+
+I use AI as a productivity tool to explore ideas, generate alternative solutions, and speed up documentation. However, I believe that important product decisions should remain under human judgement and accountability.
+
+This assignment identifies my regular tasks and classifies them into three AI usage zones:
+
+- **Green:** AI drafts and I review.
+- **Amber:** AI assists, but a person makes the decision.
+- **Red:** Keep the task human-led.
+
+## 2. Weekly Tasks and AI Zone Classification
+
+| No. | Weekly task | AI zone | Reason | Final owner |
+|---|---|---|---|---|
+| 1 | Brainstorm new product feature ideas | Green | AI can generate initial ideas based on the existing product context for me to review. | Assistant PM |
+| 2 | Draft user stories for new features | Green | AI can convert supplied requirements into structured user stories that I can review. | Assistant PM |
+| 3 | Improve and refine existing user stories | Green | AI can improve clarity and structure while I verify that the original requirements are preserved. | Assistant PM |
+| 4 | Draft feature descriptions and documentation | Green | AI can organise supplied product information into clear documentation. | Assistant PM |
+| 5 | Explore alternative solutions to user problems | Amber | AI can suggest different solutions, but a person must evaluate their suitability for users and the product. | Product Manager |
+| 6 | Define acceptance criteria | Amber | AI can suggest acceptance criteria, but a person must validate their completeness and correctness. | Product Manager |
+| 7 | Analyse user-reported problems and feedback | Amber | AI can help identify patterns, but a person must validate the underlying user needs. | Product Manager |
+| 8 | Prioritise product features | Amber | AI can support prioritisation, but business impact and product strategy require human judgement. | Product Manager |
+| 9 | Discuss technical feasibility with developers | Amber | AI can suggest technical considerations, but the development team must validate feasibility. | Technical Lead |
+| 10 | Approve final product requirements | Red | Final approval requires human accountability and an understanding of business and user needs. | Product Manager |
+| 11 | Make final product roadmap decisions | Red | Product direction involves strategic judgement and business accountability. | Product Manager |
+| 12 | Resolve sensitive stakeholder disagreements | Red | This requires human communication, empathy and judgement. | Product Manager |
+
+*Ownership above reflects a typical product team structure and should be adjusted to match actual organisational responsibilities.*
+
+## 3. Practical AI Experiment
+
+### Selected green task: Drafting user stories
+
+I selected user story creation because it is a regular product management activity where AI can help save time and improve documentation quality.
+
+### Fictional product scenario
+
+For this experiment, I used an invented e-commerce application.
+
+**Feature:** Save products to a wishlist.
+
+**Requirements:**
+- Users should be able to save products to a wishlist.
+- Users should be able to view their saved products.
+- Users should be able to remove products from their wishlist.
+- Users must be logged in to use the wishlist.
+
+All scenario details are fictional.
+
+### Prompt used
+
+You are an experienced Product Management Assistant.
+
+Task: Write user stories for a new wishlist feature in an e-commerce application.
+
+Context:
+- Users can save products to a wishlist.
+- Users can view their saved products.
+- Users can remove products from their wishlist.
+- Users must be logged in to use this feature.
+
+Use the standard user story format:
+
+"As a [type of user], I want [functionality], so that [benefit]."
+
+Create three separate user stories. For each story, include:
+1. User story.
+2. Brief description.
+3. Three acceptance criteria.
+
+Use clear, simple language. Do not introduce functionality or requirements that are not included in the supplied information.
+
+### AI-generated output
+
+**User Story 1: Add products to wishlist**
+
+As a logged-in user, I want to save products to my wishlist so that I can easily find products I am interested in later.
+
+Description:
+
+Users should be able to add products to their wishlist while browsing the application.
+
+Acceptance criteria:
+- A logged-in user can add a product to their wishlist.
+- The selected product appears in the user's wishlist.
+- Users who are not logged in are prompted to log in before using the wishlist.
+
+**User Story 2: View wishlist**
+
+As a logged-in user, I want to view my saved products so that I can revisit products I am interested in.
+
+Description:
+
+Users should have access to a section where their saved products are displayed.
+
+Acceptance criteria:
+- Logged-in users can access their wishlist.
+- All saved products are displayed in the wishlist.
+- Users who are not logged in are prompted to log in.
+
+**User Story 3: Remove products from wishlist**
+
+As a logged-in user, I want to remove products from my wishlist so that I can manage my saved products.
+
+Description:
+
+Users should be able to remove products they no longer want to keep in their wishlist.
+
+Acceptance criteria:
+- Users can remove a saved product.
+- The removed product no longer appears in the wishlist.
+- Other saved products remain in the wishlist.
+
+## 4. Fact-checking the AI output
+
+I compared the generated user stories against the original fictional requirements supplied in the prompt.
+
+| Factual claim or requirement | Verification | Checked against |
+|---|---|---|
+| Users can save products to a wishlist. | Verified | Original feature requirements |
+| Users can view saved products. | Verified | Original feature requirements |
+| Users can remove saved products. | Verified | Original feature requirements |
+| Login is required to use the wishlist. | Verified | Original feature requirements |
+| Three user stories were generated. | Verified | Requested output format |
+| Each story contains three acceptance criteria. | Verified | Requested output format |
+
+**Unsupported details to review:**
+
+The prompt did not specify how users should be redirected to log in or whether other saved products should remain after removal. These are reasonable proposed behaviours, but they were not explicitly confirmed requirements.
+
+I would therefore treat them as suggestions requiring product validation, not established product facts.
+
+## 5. My Decision
+
+I decided to use AI as a support tool for brainstorming product ideas, exploring alternative solutions, drafting user stories, and improving product documentation.
+
+I rejected allowing AI to independently decide product priorities, approve requirements, or determine the final product direction.
+
+The final review and important product decisions should remain with the responsible people.
+
+## 6. Key Learning
+
+This exercise helped me understand that AI can significantly support repetitive product management activities, especially brainstorming and documentation.
+
+However, AI-generated outputs must be checked against actual product requirements and user needs. AI should improve productivity without replacing human judgement, ownership, or accountability.
+
+---
+
+**Privacy note:** This experiment uses entirely fictional product information. No confidential company information or personal user data was used.
